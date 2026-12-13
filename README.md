@@ -1,16 +1,20 @@
-## Hi there 👋
+# Ramon Rodrigues
+Suprimentos / Procurement Operations — compras técnicas para iluminação pública e infraestrutura, com automação e IA aplicada à rotina da área.
 
-<!--
-**ramonrodrigues99/ramonrodrigues99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## O que faço hoje
+- Compras técnicas multi-fornecedor no ERP Sienge, com análise tributária aplicada (ICMS, DIFAL, IPI)
+- Mapas de cotação com fórmulas e alíquotas automatizadas
+- Indicadores da área: OTIF, savings, alçadas
 
-Here are some ideas to get you started:
+## O que construo
+- Banco de preços e base de fornecedores para decisão de compra
+- Scripts de automação (Python/openpyxl) e conferência de planilhas
+- Agentes de IA sobre base Markdown (Obsidian), com registro e rastreabilidade
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Em desenvolvimento
+- Power BI (trilha PL-300) · SQL avançado · estatística aplicada
+- Machine learning aplicado a compras — estudo inicial (projeto de previsão de preço/lead time em construção)
+- Tecnólogo em Análise e Desenvolvimento de Sistemas (UniCesumar, em andamento)
+
+## Leituras
+Lendo: O Poder da Autorresponsabilidade · Ponto de Inflexão (Flávio Augusto). Lidos: O Monge Executivo · O Homem Mais Rico da Babilônia.
