@@ -10,10 +10,10 @@ Suprimentos / Procurement Operations — compras técnicas para iluminação pú
 - Banco de preços e base de fornecedores para decisão de compra
 - Scripts de automação (Python/openpyxl) e conferência de planilhas
 - Agentes de IA sobre base Markdown (Obsidian), com registro e rastreabilidade
+- Skills em Markdown para agentes de IA — construção e manutenção de skills de processos de Suprimentos e Power BI (skills estruturadas em Markdown, documentação de processos reutilizável por agentes)
 
 ## Em desenvolvimento
 - Power BI (trilha PL-300) · SQL avançado · estatística aplicada
-- Machine learning aplicado a compras — estudo inicial (projeto de previsão de preço/lead time em construção)
 - Tecnólogo em Análise e Desenvolvimento de Sistemas (UniCesumar, em andamento)
 
 ## Leituras
